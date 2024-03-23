@@ -1,1 +1,8 @@
-Welcome to the majordomo-openhasp wiki!
+Добро пожаловать в базу знаний модуля majordomo-openhasp!
+
+Модуль предназначен для управления устройствами с прошивкой [openHASP](https://www.openhasp.com/)
+
+![image](https://github.com/Anisan/majordomo-openhasp/assets/2076860/70f31c41-b0c1-42d3-9de5-e1c21970f41f)
+
+
+
